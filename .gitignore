@@ -12,8 +12,15 @@ wheels/
 # Project-specific files
 images.png
 output.txt
-*.txt
 .python-version
+
+# Input images (users will add their own)
+images/*
+!images/.gitkeep
+
+# Extracted text files (generated output)
+extracted_texts/*
+!extracted_texts/.gitkeep
 
 # Lock files (optional - some prefer to include them)
 uv.lock
