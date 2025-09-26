@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Project-specific files
+images.png
+output.txt
+*.txt
+.python-version
+
+# Lock files (optional - some prefer to include them)
+uv.lock
